@@ -13,7 +13,7 @@ PYTEST_ARG ?= -vvv --log-level=INFO --basetemp "$(PYTEST_TMP)"
 MYSQL_SERVER_PACKAGE ?= mysql-server >= 8.0
 
 .PHONY: unittest
-unittest: version
+unittest:
 	$(PYTHON) -m pytest -vv test/
 
 .PHONY: copyright
